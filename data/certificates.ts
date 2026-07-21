@@ -40,7 +40,7 @@ export const certificates: Certificate[] = [
     title: "Industrial Internship Certificate",
     issuer: "PT Protelindo Telekomunikasi Indonesia",
     year: "2023",
-    image: "/images/certificates/protelindo.jpg",
+    image: "/images/certificates/protelindo.png",
     pdf: "/documents/certificates/pkl.pdf",
     description:
       "Completed a 3-month industrial internship in the IT Infrastructure Department.",
