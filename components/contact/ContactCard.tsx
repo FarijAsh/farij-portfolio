@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Mail,Phone, MapPin, ArrowUpRight, Download } from "lucide-react";
+import { Mail, Phone, MapPin, ArrowUpRight, Download } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 import { Contact } from "@/data/contact";
@@ -48,23 +48,21 @@ export default function ContactCard({ contact }: Props) {
         </div>
 
         <div className="flex items-center gap-4">
-  <div className="rounded-2xl bg-[#C8A96A]/10 p-3 text-[#C8A96A]">
-    <Phone size={22} />
-  </div>
+          <div className="rounded-2xl bg-[#C8A96A]/10 p-3 text-[#C8A96A]">
+            <Phone size={22} />
+          </div>
 
-  <div>
-    <p className="text-sm text-neutral-500">
-      Phone
-    </p>
+          <div>
+            <p className="text-sm text-neutral-500">Phone</p>
 
-    <a
-      href={`tel:${contact.phone.replace(/-/g, "")}`}
-      className="transition hover:text-[#C8A96A]"
-    >
-      {contact.phone}
-    </a>
-  </div>
-</div>
+            <a
+              href={`tel:${contact.phone.replace(/-/g, "")}`}
+              className="transition hover:text-[#C8A96A]"
+            >
+              {contact.phone}
+            </a>
+          </div>
+        </div>
 
         <div className="flex items-center gap-4">
           <div className="rounded-2xl bg-[#C8A96A]/10 p-3 text-[#C8A96A]">

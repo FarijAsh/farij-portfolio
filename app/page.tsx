@@ -9,6 +9,7 @@ import Certificates from "@/components/sections/Certificates";
 import Contact from "@/components/sections/Contact";
 import { ActiveSectionProvider } from "@/context/ActiveSectionContext";
 import Experience from "@/components/sections/Experience";
+
 export default function Home() {
   return (
   <ActiveSectionProvider>

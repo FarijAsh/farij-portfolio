@@ -40,22 +40,20 @@ export default function LabCard({ lab }: Props) {
       </div>
 
       <div className="mt-4 flex flex-wrap gap-2">
-  <span
-    className={`rounded-full border px-3 py-1 text-xs font-medium ${
-      lab.status === "Completed"
-        ? "border-emerald-500/20 bg-emerald-500/10 text-emerald-400"
-        : "border-yellow-500/20 bg-yellow-500/10 text-yellow-400"
-    }`}
-  >
-    {lab.status}
-  </span>
+        <span
+          className={`rounded-full border px-3 py-1 text-xs font-medium ${
+            lab.status === "Completed"
+              ? "border-emerald-500/20 bg-emerald-500/10 text-emerald-400"
+              : "border-yellow-500/20 bg-yellow-500/10 text-yellow-400"
+          }`}
+        >
+          {lab.status}
+        </span>
 
-  <span
-    className="rounded-full border border-sky-500/20 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-400"
-  >
-    {lab.difficulty}
-  </span>
-</div>
+        <span className="rounded-full border border-sky-500/20 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-400">
+          {lab.difficulty}
+        </span>
+      </div>
       {/* Title */}
       <h3 className="mt-5 text-2xl font-bold transition-colors duration-300 group-hover:text-[#C8A96A]">
         {lab.title}

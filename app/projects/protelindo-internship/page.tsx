@@ -113,14 +113,6 @@ export default function ProtelindoInternshipPage() {
                 <FileText size={18} />
                 Open Documentation
               </Link>
-
-              <a
-                href={project.documentation}
-                download
-                className="inline-flex items-center gap-2 rounded-xl border border-[#C8A96A] px-6 py-3 text-[#C8A96A] transition hover:bg-[#C8A96A]/10"
-              >
-                Download PDF
-              </a>
             </div>
           </section>
         )}

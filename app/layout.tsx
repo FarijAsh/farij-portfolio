@@ -1,7 +1,22 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Farij Ashidiqi",
+  url: "https://farij-portfolio.vercel.app",
+  image: "https://farij-portfolio.vercel.app/images/profile/Profile.png",
+  jobTitle: "IT Infrastructure & Network Engineer",
+  alumniOf: {
+    "@type": "CollegeOrUniversity",
+    name: "Institut Teknologi dan Bisnis Swadharma",
+  },
+  sameAs: [
+    "https://www.linkedin.com/in/farij-ashidiqi/",
+    "https://github.com/FarijAsh",
+  ],
+};
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -13,7 +28,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://farij.dev.vercel.app"),
+  metadataBase: new URL("https://farij-portfolio.vercel.app"),
 
   title: {
     default: "Farij Ashidiqi | IT Infrastructure & Network Engineer",
@@ -60,7 +75,7 @@ export const metadata: Metadata = {
     description:
       "Portfolio showcasing networking, infrastructure, Windows Server, MikroTik, Cisco, and cybersecurity projects.",
 
-    url: "https://farij.dev.vercel.app",
+    url: "https://farij-portfolio.vercel.app",
 
     siteName: "Farij Portfolio",
 
@@ -97,7 +112,15 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personSchema),
+          }}
+        />
+      </body>
     </html>
   );
 }
