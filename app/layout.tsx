@@ -7,7 +7,7 @@ const personSchema = {
   "@type": "Person",
   name: "Farij Ashidiqi",
   url: "https://farij-portfolio.vercel.app",
-  image: "https://farij-portfolio.vercel.app/images/profile/Profile.png",
+  image: "https://farij-portfolio.vercel.app/images/profile/Profil.png",
   jobTitle: "IT Infrastructure & Network Engineer",
   alumniOf: {
     "@type": "CollegeOrUniversity",

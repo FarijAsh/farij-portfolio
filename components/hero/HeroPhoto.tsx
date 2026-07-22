@@ -26,7 +26,7 @@ export default function HeroPhoto() {
           "
         >
           <Image
-            src="/images/profile/Profile.png"
+            src="/images/profile/Profil.png"
             alt="Portrait of Farij Ashidiqi, IT Infrastructure & Network Engineer"
             width={380}
             height={480}
