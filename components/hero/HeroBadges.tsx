@@ -1,8 +1,8 @@
 import {
-  ShieldCheck,
+  MonitorCog,
   Network,
   Server,
-  BadgeCheck,
+  Router,
 } from "lucide-react";
 
 const badges = [
@@ -11,16 +11,16 @@ const badges = [
     label: "Networking",
   },
   {
-    icon: Server,
+    icon: Router,
     label: "MikroTik",
   },
   {
-    icon: ShieldCheck,
-    label: "FortiGate",
+    icon: MonitorCog,
+    label: "IT Support",
   },
   {
-    icon: BadgeCheck,
-    label: "COBIT 2019",
+    icon: Server,
+    label: "Windows Server",
   },
 ];
 
